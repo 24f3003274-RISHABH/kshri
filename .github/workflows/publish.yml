@@ -1,0 +1,39 @@
+name: Test & Publish to PyPI
+
+on:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: read
+
+jobs:
+  test-and-publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: pypi
+      url: https://pypi.org
+    permissions:
+      id-token: write
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install build tools & verify package imports
+        run: |
+          python -m pip install --upgrade pip build
+          pip install -e .
+          python -c "import kshri; from kshri.datasets import load_ipl, load_startups; print('Kshri verified:', kshri.__version__)"
+
+      - name: Build wheel and sdist
+        run: python -m build
+
+      - name: Publish distribution to PyPI
+        uses: pypa/gh-action-pypi-publish@release/v1
