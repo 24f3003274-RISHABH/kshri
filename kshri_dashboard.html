@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Kshri EDA Dashboard</title>
+<style>
+  body { font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; margin: 0; padding: 24px; }
+  .header { display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #1e293b; padding-bottom: 16px; margin-bottom: 24px; }
+  .badge { background: #38bdf8; color: #0f172a; font-weight: 700; padding: 4px 10px; border-radius: 999px; font-size: 13px; }
+  .kpi-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; margin-bottom: 24px; }
+  .kpi { background: #1e293b; padding: 16px; border-radius: 12px; }
+  .kpi span { color: #94a3b8; font-size: 13px; }
+  .kpi h2 { margin: 6px 0 0; font-size: 26px; color: #38bdf8; }
+  .alerts { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-bottom: 24px; }
+  .alert-box { background: #1e293b; border-left: 4px solid #f59e0b; padding: 16px; border-radius: 8px; line-height: 1.5; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin-bottom: 28px; }
+  .card { background: #1e293b; padding: 18px; border-radius: 12px; }
+  .card h3 { margin: 0 0 12px; color: #e2e8f0; border-bottom: 1px solid #334155; padding-bottom: 8px; }
+  .stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 12px; }
+  .stat-grid span { display: block; font-size: 12px; color: #94a3b8; }
+  .insight { font-size: 13px; color: #cbd5e1; background: #0f172a; padding: 10px; border-radius: 8px; margin: 8px 0 0; }
+  table { width: 100%; border-collapse: collapse; background: #1e293b; border-radius: 12px; overflow: hidden; }
+  th, td { padding: 10px 14px; text-align: left; border-bottom: 1px solid #334155; font-size: 14px; }
+  th { background: #334155; color: #38bdf8; }
+  .null-tag { background: #ef444433; color: #f87171; padding: 2px 6px; border-radius: 4px; font-size: 12px; }
+</style>
+</head>
+<body>
+  <div class="header">
+    <div><h1 style="margin:0;">Kshri EDA Dashboard</h1><small style="color:#94a3b8;">Auto-generated Exploratory Data Analysis</small></div>
+    <span class="badge">kshri v0.2.1</span>
+  </div>
+  <div class="kpi-row">
+    <div class="kpi"><span>Total Rows</span><h2>5</h2></div>
+    <div class="kpi"><span>Total Columns</span><h2>3</h2></div>
+    <div class="kpi"><span>Missing Cells</span><h2>1</h2></div>
+  </div>
+  <div class="alerts">
+    <div class="alert-box"><strong>Kshri Roast:</strong><br>Dataset size: 5 rows.<br>Bro, you have 1 missing values. Did your cat walk on the keyboard?</div>
+    <div class="alert-box" style="border-color:#38bdf8;"><strong>Vibe Check:</strong><br>Vibe check passed! All columns look consistent.</div>
+  </div>
+  <h2>Column Analysis</h2>
+  <div class="cards">
+        <div class="card">
+            <h3>employee</h3>
+            
+                <div class="stat-grid">
+                    <div><span>Type</span><strong>Text / Categorical</strong></div>
+                    <div><span>Unique</span><strong>5</strong></div>
+                    <div><span>Top Value</span><strong>Neha</strong></div>
+                    <div><span>Missing</span><strong>0</strong></div>
+                </div>
+            
+        </div>
+        
+        <div class="card">
+            <h3>salary</h3>
+            
+                <div class="stat-grid">
+                    <div><span>Mean</span><strong>168750</strong></div>
+                    <div><span>Median</span><strong>82500.0</strong></div>
+                    <div><span>Min / Max</span><strong>60000 / 450000</strong></div>
+                    <div><span>Missing</span><strong>1</strong></div>
+                </div>
+                <svg width="100%" height="55" viewBox="0 0 40 55"><rect x="0" y="47" width="7" height="8" rx="2" fill="#38bdf8"/><rect x="10" y="46" width="7" height="9" rx="2" fill="#38bdf8"/><rect x="20" y="44" width="7" height="11" rx="2" fill="#38bdf8"/><rect x="30" y="2" width="7" height="53" rx="2" fill="#38bdf8"/></svg>
+                <p class="insight">Most numbers sit around 82500.0 (average is 168750.0). The smallest is 60000 and the biggest is 450000. Watch out: that massive spike at 450000 is pulling your average way up!</p>
+            
+        </div>
+        
+        <div class="card">
+            <h3>experience</h3>
+            
+                <div class="stat-grid">
+                    <div><span>Mean</span><strong>3.6</strong></div>
+                    <div><span>Median</span><strong>3</strong></div>
+                    <div><span>Min / Max</span><strong>1 / 8</strong></div>
+                    <div><span>Missing</span><strong>0</strong></div>
+                </div>
+                <svg width="100%" height="55" viewBox="0 0 50 55"><rect x="0" y="47" width="7" height="8" rx="2" fill="#38bdf8"/><rect x="10" y="41" width="7" height="14" rx="2" fill="#38bdf8"/><rect x="20" y="35" width="7" height="20" rx="2" fill="#38bdf8"/><rect x="30" y="28" width="7" height="27" rx="2" fill="#38bdf8"/><rect x="40" y="2" width="7" height="53" rx="2" fill="#38bdf8"/></svg>
+                <p class="insight">Most numbers sit around 3.0 (average is 3.6). The smallest is 1 and the biggest is 8.</p>
+            
+        </div>
+        </div>
+  <h2>Data Preview (First 5 Rows)</h2>
+  <table><thead><tr><th>employee</th><th>salary</th><th>experience</th></tr></thead><tbody><tr><td>Rishabh</td><td>60000</td><td>1</td></tr><tr><td>Aman</td><td>75000</td><td>2</td></tr><tr><td>Riya</td><td><span class="null-tag">None</span></td><td>3</td></tr><tr><td>Kabir</td><td>90000</td><td>4</td></tr><tr><td>Neha</td><td>450000</td><td>8</td></tr></tbody></table>
+</body>
+</html>

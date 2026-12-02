@@ -13,8 +13,9 @@ from .modern import (
     cosine_similarity,
     to_llm_prompt,
 )
+from .dashboard import dashboard
 
-__version__ = "0.2.0"
+__version__ = "0.2.1"
 __all__ = [
     "Array",
     "DataFrame",
@@ -28,4 +29,5 @@ __all__ = [
     "quick_predict",
     "cosine_similarity",
     "to_llm_prompt",
+    "dashboard",
 ]
