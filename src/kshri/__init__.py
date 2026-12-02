@@ -15,7 +15,7 @@ from .modern import (
 )
 from .eda import dashboard
 
-__version__ = "0.2.2"
+__version__ = "0.2.3"
 __all__ = [
     "Array",
     "DataFrame",
