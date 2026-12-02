@@ -7,8 +7,14 @@ from .crazy import (
     explain_like_im_5,
     indian_format,
 )
+from .modern import (
+    bar_chart,
+    quick_predict,
+    cosine_similarity,
+    to_llm_prompt,
+)
 
-__version__ = "0.1.1"
+__version__ = "0.2.0"
 __all__ = [
     "Array",
     "DataFrame",
@@ -18,4 +24,8 @@ __all__ = [
     "time_travel",
     "explain_like_im_5",
     "indian_format",
+    "bar_chart",
+    "quick_predict",
+    "cosine_similarity",
+    "to_llm_prompt",
 ]
