@@ -14,8 +14,9 @@ from .modern import (
     to_llm_prompt,
 )
 from .eda import dashboard
+from . import datasets
 
-__version__ = "0.2.3"
+__version__ = "0.3.0"
 __all__ = [
     "Array",
     "DataFrame",
@@ -30,4 +31,5 @@ __all__ = [
     "cosine_similarity",
     "to_llm_prompt",
     "dashboard",
+    "datasets",
 ]
