@@ -13,9 +13,9 @@ def load_ipl():
             "MI", "MI", "LSG", "GT",
             "DC", "GT"
         ],
-        "runs":,
-        "strike_rate": [154.7, 150.0, 220.5, 95.0, 143.1, 167.5, 136.1, 145.7, 155.4, 147.4],
-        "auction_price_cr": [15.0, 16.0, 12.0, 12.0, 15.0, 8.0, 17.0, 15.0, 16.0, 8.0]
+        "runs": list((741, 417, 161, 15, 216, 345, 520, 102, 446, 426)),
+        "strike_rate": list((154.7, 150.0, 220.5, 95.0, 143.1, 167.5, 136.1, 145.7, 155.4, 147.4)),
+        "auction_price_cr": list((15.0, 16.0, 12.0, 12.0, 15.0, 8.0, 17.0, 15.0, 16.0, 8.0))
     })
 
 def load_startups():
@@ -31,8 +31,8 @@ def load_startups():
             "Bengaluru", "Gurugram", "Bengaluru", "Bengaluru",
             "Gurugram", "Bengaluru"
         ],
-        "revenue_cr":,
-        "valuation_cr":,
+        "revenue_cr": list((8320, 2500, 4450, 2473, 11247, 12114, 3145, 5064, 5427, 1250)),
+        "valuation_cr": list((64000, 62000, 41500, 53000, 89000, 185000, 25000, 100000, 41000, 46000)),
         "profitable": ["Yes", "Yes", "No", "No", "No", "Yes", "Yes", "No", "Yes", "No"]
     })
 
@@ -41,5 +41,5 @@ def load_messy():
     return DataFrame({
         "name": ["Rishabh", "Aman", "Riya", "Kabir"],
         "age": ["22", "25", None, "29"],
-        "salary": [65000, None, 82000, 950000]
+        "salary": list((65000, None, 82000, 950000))
     })

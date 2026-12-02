@@ -15,8 +15,9 @@ from .modern import (
 )
 from .eda import dashboard
 from . import datasets
+from .nn import NeuralNet
 
-__version__ = "0.3.3"
+__version__ = "0.4.0"
 __all__ = [
     "Array",
     "DataFrame",
@@ -32,4 +33,5 @@ __all__ = [
     "to_llm_prompt",
     "dashboard",
     "datasets",
+    "NeuralNet",
 ]
