@@ -13,9 +13,9 @@ from .modern import (
     cosine_similarity,
     to_llm_prompt,
 )
-from .dashboard import dashboard
+from .eda import dashboard
 
-__version__ = "0.2.1"
+__version__ = "0.2.2"
 __all__ = [
     "Array",
     "DataFrame",

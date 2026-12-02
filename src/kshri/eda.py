@@ -109,7 +109,7 @@ def dashboard(df, filename="kshri_dashboard.html", open_browser=True):
 <body>
   <div class="header">
     <div><h1 style="margin:0;">Kshri EDA Dashboard</h1><small style="color:#94a3b8;">Auto-generated Exploratory Data Analysis</small></div>
-    <span class="badge">kshri v0.2.1</span>
+    <span class="badge">kshri v0.2.2</span>
   </div>
   <div class="kpi-row">
     <div class="kpi"><span>Total Rows</span><h2>{num_rows}</h2></div>
