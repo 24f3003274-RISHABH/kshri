@@ -137,7 +137,7 @@ class VectorStore:
     def build_prompt(self, query, top_k=3, mode="hybrid", where=None, system_instruction=None):
         hits = self.search(query, top_k, mode, where)
         inst = system_instruction or "Answer the user question using ONLY the context below. Cite sources like [Source 1]."
-        ctx = "No relevant documents found." if not hits else "\n\n".join(f"[Source {idx} | {h['metadata'].get('source', f'Doc #{h[\"id\"]}')} | score={h['score']}]: {h['text']}" for idx, h in enumerate(hits, 1))
+        ctx = "No relevant documents found." if not hits else "\n\n".join(f"[Source {idx} | {h['metadata'].get('source', 'Doc')} | score={h['score']}]: {h['text']}" for idx, h in enumerate(hits, 1))
         return f"{inst}\n\n### Retrieved Context:\n{ctx}\n\n### User Question:\n{query}\n\n### Grounded Answer:\n"
 
     def save(self, filepath):
