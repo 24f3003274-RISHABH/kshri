@@ -85,7 +85,7 @@ def dashboard(df, filename="kshri_dashboard.html", open_browser=True):
 <meta charset="UTF-8">
 <title>Kshri EDA Dashboard</title>
 <style>
-  body {{ font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; margin: 0; padding: 24px; } h1, h2 { color: #f8fafc !important; }}
+  body {{ font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #f8fafc; margin: 0; padding: 24px; }} h1, h2 {{ color: #f8fafc !important; }}
   .header {{ display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #1e293b; padding-bottom: 16px; margin-bottom: 24px; }}
   .badge {{ background: #38bdf8; color: #0f172a; font-weight: 700; padding: 4px 10px; border-radius: 999px; font-size: 13px; }}
   .kpi-row {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 16px; margin-bottom: 24px; }}
@@ -109,7 +109,7 @@ def dashboard(df, filename="kshri_dashboard.html", open_browser=True):
 <body>
   <div class="header">
     <div><h1 style="margin:0;">Kshri EDA Dashboard</h1><small style="color:#94a3b8;">Auto-generated Exploratory Data Analysis</small></div>
-    <span class="badge">kshri v0.3.1</span>
+    <span class="badge">kshri v0.3.2</span>
   </div>
   <div class="kpi-row">
     <div class="kpi"><span>Total Rows</span><h2>{num_rows}</h2></div>
