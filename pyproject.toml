@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kshri"
+version = "0.1.0"
+authors = [
+  { name="Rishabh", email="rishabh@example.com" },
+]
+description = "Kshri: A fun, lightweight array and dataframe library with personality."
+readme = "README.md"
+requires-python = ">=3.8"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
